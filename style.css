@@ -111,3 +111,12 @@ button:active {
         margin-bottom: 26px;
     }
 }   
+footer
+    {
+        margin-top: auto;
+        padding-top: 48px;
+        color: #686477;
+        font-family: Arial, sans-serif;
+        font-size: 0.875rem;
+        text-align: center;
+    }
